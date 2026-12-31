@@ -1,0 +1,7 @@
+jupyter
+pandas>=3.0
+numpy
+matplotlib
+seaborn
+scipy
+scikit-learn

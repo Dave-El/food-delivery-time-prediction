@@ -1,0 +1,4 @@
+# dataset dan hasil olahannya tidak ikut diunggah
+*.csv
+.ipynb_checkpoints/
+.venv/
